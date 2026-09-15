@@ -12,7 +12,6 @@
     "@types/react-intl": "^3.0.0",
     "@vtex/test-tools": "^3.1.0",
     "@vtex/tsconfig": "^0.4.4",
-    "algoliapartnerus.alg-int": "https://peterhale--algoliapartnerus.myvtex.com/_v/private/typings/linked/v1/algoliapartnerus.alg-int@1.0.0-beta.0+build1657721494/public/@types/algoliapartnerus.alg-int",
     "apollo-cache-inmemory": "^1.6.5",
     "graphql": "14.6.0",
     "typescript": "3.9.7",

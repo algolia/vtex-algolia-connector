@@ -1792,10 +1792,6 @@ ajv@^6.5.5:
     json-schema-traverse "^0.4.1"
     uri-js "^4.2.2"
 
-"algoliapartnerus.alg-int@https://peterhale--algoliapartnerus.myvtex.com/_v/private/typings/linked/v1/algoliapartnerus.alg-int@1.0.0-beta.0+build1657721494/public/@types/algoliapartnerus.alg-int":
-  version "1.0.0-beta.0"
-  resolved "https://peterhale--algoliapartnerus.myvtex.com/_v/private/typings/linked/v1/algoliapartnerus.alg-int@1.0.0-beta.0+build1657721494/public/@types/algoliapartnerus.alg-int#96aa77d9f36b48dcc1f2bccfbd495aace9208f53"
-
 algoliasearch-helper@>=3, algoliasearch-helper@^3.7.0:
   version "3.7.0"
   resolved "https://registry.yarnpkg.com/algoliasearch-helper/-/algoliasearch-helper-3.7.0.tgz#c0a0493df84d850360f664ad7a9d4fc78a94fd78"
